@@ -280,7 +280,8 @@ body[data-page="home"] {
   content: "";
   pointer-events: none;
 }
-.home-portrait img { position: relative; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 40% 44%; background: #e4e3df; }
+.home-portrait-frame { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; background: #e4e3df; }
+.home-portrait-frame img { position: absolute; width: 240%; max-width: none; height: auto; left: -45%; top: -110%; }
 .home-portrait figcaption {
   display: flex;
   flex-wrap: wrap;
